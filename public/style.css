@@ -1,0 +1,21 @@
+body {
+    min-height: 100vh;
+}
+
+header h1 {
+    font-size: 2rem;
+}
+
+.card {
+    border: none;
+}
+
+table th,
+table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+footer {
+    margin-top: 40px;
+}
